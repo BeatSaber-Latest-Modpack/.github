@@ -72,6 +72,10 @@ Mods that change or improve how the game plays.
 | [ClearMind](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ClearMind) | Hides non-gameplay V3 walls or makes walls transparent. |
 | [IntroSkip](https://github.com/BeatSaber-Latest-Modpack/Intro-Skip) | Skips long empty intros and outros in songs. |
 | [JDFixer](https://github.com/BeatSaber-Latest-Modpack/JDFixer) | Forces your preferred jump distance or reaction time across all maps. |
+| [FocusMod](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_FocusMod) | Hides your score (or the whole HUD) except during breaks, so you can focus on the notes. |
+| [NoteCutGuide](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_NoteCutGuide) | Adds a guide line to arrow notes showing the cut direction. |
+
+> 💡 **Overlap:** Tweaks55 also has a "Make Walls Transparent" option. If that is all you need from ClearMind, use only one of them.
 
 ### 🕹️ Comfort & Controls
 
@@ -83,6 +87,7 @@ Mods for adjusting your setup, controllers and play space.
 | [Height](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_Height) | Set an exact player height and finer room offset and rotation steps. |
 | [SmoothedController](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SmoothedController) | Smooths controller movement in menus so the UI is easier to use. |
 | [PauseKey](https://github.com/BeatSaber-Latest-Modpack/PauseKey) | Lets you set a custom key to pause the game. |
+| [StepBackWall](https://github.com/BeatSaber-Latest-Modpack/StepBackWall) | Brings back the "Step Back" wall that warns you when you leave the play area. |
 
 ### 🎵 Songs & Playlists
 
@@ -99,6 +104,8 @@ Find, download, organize and rate custom songs.
 | [LevelListExtension](https://github.com/BeatSaber-Latest-Modpack/levelListExtension) | Shows your high score and other map info directly in the song list. |
 | [CustomCampaigns](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomCampaigns) | Play user-made campaigns. |
 
+> 💡 **Pick one:** BeatSaverDownloader and BetterSongSearch both let you search and download BeatSaver songs in-game.
+
 ### 📊 Counters & Stats
 
 Track your performance during and after a play.
@@ -111,6 +118,9 @@ Track your performance during and after a play.
 | [PPCounter](https://github.com/BeatSaber-Latest-Modpack/PPCounter) | Counters+ counter showing how much pp your current play is worth on ranked maps. |
 | [BeatmapScanner](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_BeatmapScanner) | Analyzes a map's difficulty (star, pass and tech ratings, EBPM and more). |
 | [SkillProgression](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SkillProgression) | Shows where you stand by play style and suggests what to play next to improve. |
+| [ExpCounter](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ExpCounter) | Counters+ counter showing how much BeatLeader XP your current play is worth. |
+| [FPS-Counter](https://github.com/BeatSaber-Latest-Modpack/FPS-Counter) | Shows your in-game FPS, with optional Counters+ integration. |
+| [SliceVisualizer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-SliceVisualizer) | Shows how far off-center each cut is, to help you train accuracy. |
 
 ### 🎥 Streaming & Recording
 
@@ -134,6 +144,9 @@ Change how the game looks.
 | [HitScoreVisualizer](https://github.com/BeatSaber-Latest-Modpack/HitScoreVisualizer) | Colors and customizes the score popups when you hit notes. |
 | [HideTheGradient](https://github.com/BeatSaber-Latest-Modpack/HideTheGradient) | Removes the gradient background added to older environments. |
 | [KeepMyOverridesPls](https://github.com/BeatSaber-Latest-Modpack/KeepMyOverridesPls) | Stops the game from disabling your environment and color scheme overrides. |
+| [CustomBanners](https://github.com/BeatSaber-Latest-Modpack/CustomBanners) | Replaces the main menu banners with your own images. |
+| [PitchBlack](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_PitchBlack) | Turns off environment lighting events and effects for a dark, static environment. |
+| [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | Shows cute anime images from various web APIs in-game. |
 
 ### 🏆 Leaderboards
 
@@ -156,6 +169,8 @@ Quality-of-life, tweaks and performance improvements.
 | [GottaGoFast](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_GottaGoFast) | Greatly cuts load times when starting, restarting and leaving songs. |
 | [Tweaks55](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_Tweaks55) | Collection of small tweaks (bomb color, disable debris, particles, and more). |
 | [Enhancements](https://github.com/BeatSaber-Latest-Modpack/Enhancements) | Adds an in-game clock, reminders, break timer and separate volume controls. |
+| [Scribble](https://github.com/BeatSaber-Latest-Modpack/Scribble) | Lets you draw in 3D in the game scene. |
+| [TakeMeToResults](https://github.com/BeatSaber-Latest-Modpack/TakeMeToResults) | Adds a button that skips straight to the results screen. |
 | MaybeStutterFix | Stops the audio sync from hard-snapping song time on small drifts, which can cause stutters. |
 | MemoryMinimizer | Downscales custom song covers to save memory, and can let garbage collection run while paused. |
 

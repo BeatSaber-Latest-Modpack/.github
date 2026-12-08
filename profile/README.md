@@ -36,6 +36,8 @@ Shared libraries that many other mods depend on.
 | [BeatSaberPlaylistsLib](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlaylistsLib) | Reads, writes and manages playlists for other mods. |
 | [SabersCore](https://github.com/BeatSaber-Latest-Modpack/SabersCore) | Shared utilities for custom saber mods. |
 | [ModifiersCore](https://github.com/BeatSaber-Latest-Modpack/modifiers-core) | Framework for creating and managing custom gameplay modifiers. |
+| [ChatPlexSDK](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK_BS) | Shared SDK required by the BeatSaberPlus modules. |
+| [CatCore](https://github.com/BeatSaber-Latest-Modpack/CatCore) | Shared Twitch chat connection used by stream mods like EnhancedStreamChat and Cherry. |
 
 ### 📦 Third-Party Libraries
 
@@ -49,6 +51,8 @@ General .NET and web API libraries bundled because mods need them.
 | System.IO.Compression.FileSystem | .NET library for working with ZIP files on disk. |
 | [BeatSaverSharp](https://github.com/lolPants/BeatSaverSharp) | C# client for the BeatSaver API. |
 | ScoreSaberSharp | C# client for the ScoreSaber API. |
+| [websocket-sharp](https://github.com/sta/websocket-sharp) | C# WebSocket client and server library (used by PPPredictor). |
+| [Yoga](https://github.com/reactive-platform/yoga-binding) | Layout engine used by the Reactive UI libraries. |
 
 ### 🗺️ Custom Map Support
 
@@ -74,6 +78,7 @@ Mods that change or improve how the game plays.
 | [JDFixer](https://github.com/BeatSaber-Latest-Modpack/JDFixer) | Forces your preferred jump distance or reaction time across all maps. |
 | [FocusMod](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_FocusMod) | Hides your score (or the whole HUD) except during breaks, so you can focus on the notes. |
 | [NoteCutGuide](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_NoteCutGuide) | Adds a guide line to arrow notes showing the cut direction. |
+| [MorePreciseNoteJumpDuration](https://github.com/BeatSaber-Latest-Modpack/MorePreciseNoteJumpDuration) | Lets you set the fixed note jump duration (reaction time) more precisely. |
 
 > 💡 **Overlap:** Tweaks55 also has a "Make Walls Transparent" option. If that is all you need from ClearMind, use only one of them.
 
@@ -103,6 +108,7 @@ Find, download, organize and rate custom songs.
 | [PlaylistManager](https://github.com/BeatSaber-Latest-Modpack/PlaylistManager) | Loads, creates and organizes playlists in-game. |
 | [LevelListExtension](https://github.com/BeatSaber-Latest-Modpack/levelListExtension) | Shows your high score and other map info directly in the song list. |
 | [CustomCampaigns](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomCampaigns) | Play user-made campaigns. |
+| [DiTails](https://github.com/BeatSaber-Latest-Modpack/DiTails) | Shows extra map details (large cover, hash, BeatSaver description) and lets you vote from the menu. |
 
 > 💡 **Pick one:** BeatSaverDownloader and BetterSongSearch both let you search and download BeatSaver songs in-game.
 
@@ -121,6 +127,7 @@ Track your performance during and after a play.
 | [ExpCounter](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ExpCounter) | Counters+ counter showing how much BeatLeader XP your current play is worth. |
 | [FPS-Counter](https://github.com/BeatSaber-Latest-Modpack/FPS-Counter) | Shows your in-game FPS, with optional Counters+ integration. |
 | [SliceVisualizer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-SliceVisualizer) | Shows how far off-center each cut is, to help you train accuracy. |
+| [PPPredictor](https://github.com/BeatSaber-Latest-Modpack/PPPredictor) ([Core](https://github.com/BeatSaber-Latest-Modpack/PPPredictor.Core)) | Shows how much pp and rank a play could earn on ScoreSaber, BeatLeader and other leaderboards. |
 
 ### 🎥 Streaming & Recording
 
@@ -132,6 +139,14 @@ Tools for streamers and video creators.
 | [BeatmapInformation](https://github.com/BeatSaber-Latest-Modpack/BeatmapInformation) | Displays the current song's info behind the play space or as an overlay. |
 | [HSVLayer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_HSVLayer) | Changes the display layer of cut scores so they stay visible with UI hidden. |
 | [ImBlindedByTheLights](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ImBlindedByTheLights) | Static lights only in VR or only on desktop. |
+| [EnhancedStreamChat](https://github.com/BeatSaber-Latest-Modpack/EnhancedStreamChat-v3) | Shows your Twitch chat in-game, in menus and during play, with emotes and emoji. |
+| [Cherry](https://github.com/BeatSaber-Latest-Modpack/Cherry) | Lightweight Twitch chat song request system. |
+| [wipbot](https://github.com/BeatSaber-Latest-Modpack/wipbot) | Adds a !wip chat command so viewers can send you work-in-progress maps to play. |
+| [HttpSiraStatus](https://github.com/BeatSaber-Latest-Modpack/HttpSiraStatus) | Publishes live game state over HTTP and WebSocket for stream overlays and external tools. |
+| [HttpStatusExtention](https://github.com/BeatSaber-Latest-Modpack/HttpStatusExtention) | Adds ranked map info and live ScoreSaber, BeatLeader and AccSaber pp/AP to HttpSiraStatus. |
+| [HttpPlayButtonStatus](https://github.com/BeatSaber-Latest-Modpack/HttpPlayButtonStatus) | Sends a play-button event through HttpSiraStatus, for OBS scene-control scripts. |
+
+> 💡 **Overlap:** BeatSaberPlus has its own Chat and Chat Request modules. Use EnhancedStreamChat and Cherry or the BeatSaberPlus modules, not both.
 
 ### 🎨 Cosmetics
 
@@ -147,6 +162,9 @@ Change how the game looks.
 | [CustomBanners](https://github.com/BeatSaber-Latest-Modpack/CustomBanners) | Replaces the main menu banners with your own images. |
 | [PitchBlack](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_PitchBlack) | Turns off environment lighting events and effects for a dark, static environment. |
 | [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | Shows cute anime images from various web APIs in-game. |
+| [CustomMenuMusic](https://github.com/BeatSaber-Latest-Modpack/CustomMenuMusic) | Plays your own .ogg songs as menu music, with a "Now Playing" display. |
+
+> 💡 **Overlap:** BeatSaberPlus also has a Menu Music module. Use only one of them.
 
 ### 🏆 Leaderboards
 
@@ -165,12 +183,13 @@ Quality-of-life, tweaks and performance improvements.
 
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|
-| [BeatSaberPlus Suite](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlus) | All-in-one suite: stream chat, emote rain, chat requests, Multiplayer+ and more (with [ChatPlexSDK](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK_BS)). |
+| [BeatSaberPlus Suite](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlus) | All-in-one suite: stream chat, emote rain, chat requests, menu music, Multiplayer+ and more. |
 | [GottaGoFast](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_GottaGoFast) | Greatly cuts load times when starting, restarting and leaving songs. |
 | [Tweaks55](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_Tweaks55) | Collection of small tweaks (bomb color, disable debris, particles, and more). |
 | [Enhancements](https://github.com/BeatSaber-Latest-Modpack/Enhancements) | Adds an in-game clock, reminders, break timer and separate volume controls. |
 | [Scribble](https://github.com/BeatSaber-Latest-Modpack/Scribble) | Lets you draw in 3D in the game scene. |
 | [TakeMeToResults](https://github.com/BeatSaber-Latest-Modpack/TakeMeToResults) | Adds a button that skips straight to the results screen. |
+| [ModsTabSorter](https://github.com/BeatSaber-Latest-Modpack/ModsTabSorter) | Lets you reorder the entries in the MODS tab of the song selection menu. |
 | MaybeStutterFix | Stops the audio sync from hard-snapping song time on small drifts, which can cause stutters. |
 | MemoryMinimizer | Downscales custom song covers to save memory, and can let garbage collection run while paused. |
 

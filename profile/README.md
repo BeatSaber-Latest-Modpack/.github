@@ -1,22 +1,24 @@
-# 🎮 Beat Saber – Latest Modpack
+# Beat Saber – Latest Modpack
 
 A collection of Beat Saber mods, plugins, and libraries maintained and updated for the **latest version of Beat Saber**.
 
 The goal of this organization is to make it easier to get a fully functional modded Beat Saber setup without having to manually search for, download, and update individual plugins and their dependencies.
 
-## 📦 Download
+## Download
+
+**Game version: Beat Saber 1.47.0.** This modpack is built for Beat Saber 1.47.0 only.
 
 **Get the complete modpack here:**
 
-[⬇️ Download Latest Modpack (.zip)](404)
+[Download Latest Modpack (.zip)](404)
 
 The ZIP archive includes all currently supported plugins and their required dependencies, ready to be installed.
 
-## 📚 Included Plugins
+## Included Plugins
 
 The following plugins and libraries are currently included in the modpack. Names link to the fork in this organization, or to the original project when no fork exists.
 
-### ⚙️ Core Libraries
+### Core Libraries
 
 Shared libraries that many other mods depend on.
 
@@ -36,10 +38,11 @@ Shared libraries that many other mods depend on.
 | [BeatSaberPlaylistsLib](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlaylistsLib) | Reads, writes and manages playlists for other mods. |
 | [SabersCore](https://github.com/BeatSaber-Latest-Modpack/SabersCore) | Shared utilities for custom saber mods. |
 | [ModifiersCore](https://github.com/BeatSaber-Latest-Modpack/modifiers-core) | Framework for creating and managing custom gameplay modifiers. |
-| [ChatPlexSDK](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK_BS) | Shared SDK required by the BeatSaberPlus modules. |
+| [ChatPlexSDK](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK_BS) ([Core](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK)) | Shared SDK required by the BeatSaberPlus modules. |
 | [CatCore](https://github.com/BeatSaber-Latest-Modpack/CatCore) | Shared Twitch chat connection used by stream mods like EnhancedStreamChat and Cherry. |
+| [QuickOutline](https://github.com/BeatSaber-Latest-Modpack/QuickOutline) | Unity outline effect used by HighlightBombs (built into its DLL). |
 
-### 📦 Third-Party Libraries
+### Third-Party Libraries
 
 General .NET and web API libraries bundled because mods need them.
 
@@ -51,10 +54,10 @@ General .NET and web API libraries bundled because mods need them.
 | System.IO.Compression.FileSystem | .NET library for working with ZIP files on disk. |
 | [BeatSaverSharp](https://github.com/lolPants/BeatSaverSharp) | C# client for the BeatSaver API. |
 | ScoreSaberSharp | C# client for the ScoreSaber API. |
-| [websocket-sharp](https://github.com/sta/websocket-sharp) | C# WebSocket client and server library (used by PPPredictor). |
+| [websocket-sharp](https://github.com/sta/websocket-sharp) | C# WebSocket client and server library (used by PPPredictor and BSDataPuller). |
 | [Yoga](https://github.com/reactive-platform/yoga-binding) | Layout engine used by the Reactive UI libraries. |
 
-### 🗺️ Custom Map Support
+### Custom Map Support
 
 Frameworks that let mappers go beyond the base game. They only activate on maps that require them.
 
@@ -67,7 +70,7 @@ Frameworks that let mappers go beyond the base game. They only activate on maps 
 | [LookupID](https://github.com/BeatSaber-Latest-Modpack/Heck) | Small native helper used by the Heck suite for fast ID lookups. |
 | [MappingExtensions](https://github.com/Kylemc1413/MappingExtensions) | Older mapping framework for off-grid notes, precise walls and more. |
 
-### 🎮 Gameplay
+### Gameplay
 
 Mods that change or improve how the game plays.
 
@@ -79,10 +82,15 @@ Mods that change or improve how the game plays.
 | [FocusMod](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_FocusMod) | Hides your score (or the whole HUD) except during breaks, so you can focus on the notes. |
 | [NoteCutGuide](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_NoteCutGuide) | Adds a guide line to arrow notes showing the cut direction. |
 | [MorePreciseNoteJumpDuration](https://github.com/BeatSaber-Latest-Modpack/MorePreciseNoteJumpDuration) | Lets you set the fixed note jump duration (reaction time) more precisely. |
+| [PracticePlugin](https://github.com/BeatSaber-Latest-Modpack/PracticePlugin) | Practice Mode speed control (10% to 500%), seek bar and section looping. |
+| [HighlightBombs](https://github.com/BeatSaber-Latest-Modpack/HighlightBombs) | Adds an outline to bombs so they stand out in dark environments (uses QuickOutline). |
+| [Claws](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-Claws) | Hard modifier that shrinks your sabers to 0.3 m and changes the grip. |
+| [SquatToBegin](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SquatToBegin) | Makes you do a set number of squats before a level starts or resumes. |
+| [FailButton](https://github.com/BeatSaber-Latest-Modpack/FailButton) | Adds a button to the pause menu that fails the level. |
 
-> 💡 **Overlap:** Tweaks55 also has a "Make Walls Transparent" option. If that is all you need from ClearMind, use only one of them.
+> **Overlap:** Tweaks55 also has a "Make Walls Transparent" option. If that is all you need from ClearMind, use only one of them.
 
-### 🕹️ Comfort & Controls
+### Comfort & Controls
 
 Mods for adjusting your setup, controllers and play space.
 
@@ -93,8 +101,17 @@ Mods for adjusting your setup, controllers and play space.
 | [SmoothedController](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SmoothedController) | Smooths controller movement in menus so the UI is easier to use. |
 | [PauseKey](https://github.com/BeatSaber-Latest-Modpack/PauseKey) | Lets you set a custom key to pause the game. |
 | [StepBackWall](https://github.com/BeatSaber-Latest-Modpack/StepBackWall) | Brings back the "Step Back" wall that warns you when you leave the play area. |
+| [HapticsTweaker](https://github.com/BeatSaber-Latest-Modpack/HapticsTweaker) | Fine control over controller vibration for cuts, walls, saber clashes and more. |
+| [WaitHoldUp](https://github.com/BeatSaber-Latest-Modpack/WaitHoldUp) | Opens the pause menu as soon as a map loads, so you start when you are ready. |
+| [BetterPause](https://github.com/BeatSaber-Latest-Modpack/BetterPause) | Customizable pause menu: colors, mapper name, button styles and more. |
+| [IForgor](https://github.com/BeatSaber-Latest-Modpack/IForgor) | Shows the last notes and your saber angles in the pause menu, so you know how to resume. |
+| [FasterScroll](https://github.com/BeatSaber-Latest-Modpack/FasterScroll) | Faster song list scrolling with a custom acceleration curve and rumble. |
+| [SmallMenu](https://github.com/BeatSaber-Latest-Modpack/BeatSaberSmallMenu) | Makes the main menu smaller again. |
+| [DrinkWater](https://github.com/BeatSaber-Latest-Modpack/DrinkWater) | Reminds you to drink water during play sessions. |
 
-### 🎵 Songs & Playlists
+> **Overlap:** Tweaks55 has a song list scroll speed option and custom rumble. Leave them at their defaults if you use FasterScroll or HapticsTweaker (HapticsTweaker warns you when Tweaks55 rumble settings fight with it). Enhancements also has reminders and a break timer, which can cover what DrinkWater does.
+
+### Songs & Playlists
 
 Find, download, organize and rate custom songs.
 
@@ -109,10 +126,15 @@ Find, download, organize and rate custom songs.
 | [LevelListExtension](https://github.com/BeatSaber-Latest-Modpack/levelListExtension) | Shows your high score and other map info directly in the song list. |
 | [CustomCampaigns](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomCampaigns) | Play user-made campaigns. |
 | [DiTails](https://github.com/BeatSaber-Latest-Modpack/DiTails) | Shows extra map details (large cover, hash, BeatSaver description) and lets you vote from the menu. |
+| [RandomSongPlayer](https://github.com/BeatSaber-Latest-Modpack/RandomSongPlayer) | Downloads a random song from BeatSaver and plays it. |
+| [SongRankedBadge](https://github.com/BeatSaber-Latest-Modpack/SongRankedBadge) | Shows a map's ranked status as a badge in the song list. |
+| [BetterSort](https://github.com/BeatSaber-Latest-Modpack/BetterSort) | Adds accuracy and last-played sorts to BetterSongList. |
+| [BetterSongList-PlayCount](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-BetterSongList-PlayCount) | Adds a "Play Count" sort to BetterSongList. |
+| [BetterSongList_RandomSort](https://github.com/BeatSaber-Latest-Modpack/BetterSongList_RandomSort) | Adds a random (shuffled) sort to BetterSongList. |
 
-> 💡 **Pick one:** BeatSaverDownloader and BetterSongSearch both let you search and download BeatSaver songs in-game.
+> **Pick one:** BeatSaverDownloader and BetterSongSearch both let you search and download BeatSaver songs in-game.
 
-### 📊 Counters & Stats
+### Counters & Stats
 
 Track your performance during and after a play.
 
@@ -128,8 +150,14 @@ Track your performance during and after a play.
 | [FPS-Counter](https://github.com/BeatSaber-Latest-Modpack/FPS-Counter) | Shows your in-game FPS, with optional Counters+ integration. |
 | [SliceVisualizer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-SliceVisualizer) | Shows how far off-center each cut is, to help you train accuracy. |
 | [PPPredictor](https://github.com/BeatSaber-Latest-Modpack/PPPredictor) ([Core](https://github.com/BeatSaber-Latest-Modpack/PPPredictor.Core)) | Shows how much pp and rank a play could earn on ScoreSaber, BeatLeader and other leaderboards. |
+| [SliceDetails](https://github.com/BeatSaber-Latest-Modpack/SliceDetails) | Shows your average cut per angle and grid position in the pause menu and results screen. |
+| [ComboSplitter](https://github.com/BeatSaber-Latest-Modpack/ComboSplitter) | Splits the combo counter to show the combo of each hand. |
+| [PerformanceMeter](https://github.com/BeatSaber-Latest-Modpack/PerformanceMeter) | Graph of your energy, accuracy or cut scores over the map on the results screen. |
+| [SongChartVisualizer](https://github.com/BeatSaber-Latest-Modpack/SongChartVisualizer) | In-game chart of the map's note density and difficulty. |
 
-### 🎥 Streaming & Recording
+> **Pick one:** SongChartVisualizer and the BeatSaberPlus Song Chart Visualizer module both show the in-game chart. They are marked as conflicting, so only one will load.
+
+### Streaming & Recording
 
 Tools for streamers and video creators.
 
@@ -145,10 +173,13 @@ Tools for streamers and video creators.
 | [HttpSiraStatus](https://github.com/BeatSaber-Latest-Modpack/HttpSiraStatus) | Publishes live game state over HTTP and WebSocket for stream overlays and external tools. |
 | [HttpStatusExtention](https://github.com/BeatSaber-Latest-Modpack/HttpStatusExtention) | Adds ranked map info and live ScoreSaber, BeatLeader and AccSaber pp/AP to HttpSiraStatus. |
 | [HttpPlayButtonStatus](https://github.com/BeatSaber-Latest-Modpack/HttpPlayButtonStatus) | Sends a play-button event through HttpSiraStatus, for OBS scene-control scripts. |
+| [BSDataPuller](https://github.com/BeatSaber-Latest-Modpack/BSDataPuller) | Sends live map and score data over a WebSocket for overlays such as BSDP-Overlay. Works with multi-PC setups. |
 
-> 💡 **Overlap:** BeatSaberPlus has its own Chat and Chat Request modules. Use EnhancedStreamChat and Cherry or the BeatSaberPlus modules, not both.
+> **Overlap:** HttpSiraStatus, BSDataPuller and the BeatSaberPlus Song Overlay module all send live game data to overlays. They can run together, but you usually only need the one your overlay reads (BeatSaberPlus warns in chat when it sees more than one, for performance reasons).
 
-### 🎨 Cosmetics
+> **Overlap:** BeatSaberPlus has its own Chat and Chat Request modules. Use EnhancedStreamChat and Cherry or the BeatSaberPlus modules, not both.
+
+### Cosmetics
 
 Change how the game looks.
 
@@ -163,10 +194,19 @@ Change how the game looks.
 | [PitchBlack](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_PitchBlack) | Turns off environment lighting events and effects for a dark, static environment. |
 | [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | Shows cute anime images from various web APIs in-game. |
 | [CustomMenuMusic](https://github.com/BeatSaber-Latest-Modpack/CustomMenuMusic) | Plays your own .ogg songs as menu music, with a "Now Playing" display. |
+| [BeatSaberTheater](https://github.com/BeatSaber-Latest-Modpack/BeatSaberTheater) | Plays music videos in the background of maps (successor to Cinema). |
+| [Greetings](https://github.com/BeatSaber-Latest-Modpack/Greetings) | Plays a video when the game starts or exits, or on demand. |
+| [ImageFactory](https://github.com/BeatSaber-Latest-Modpack/ImageFactory) | Place and customize your own images around the game. |
+| [ImageCoverExpander](https://github.com/BeatSaber-Latest-Modpack/ImageCoverExpander) | Expands the song cover to fill the level details panel. |
+| [SoundReplacer](https://github.com/BeatSaber-Latest-Modpack/SoundReplacer) | Replaces hit, miss, click, level cleared/failed sounds and menu music. |
+| [MenuSelector](https://github.com/BeatSaber-Latest-Modpack/MenuSelector) | Switch between the built-in main menu environments. |
+| [ParticleOverdrive](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-ParticleOverdrive) | Adjusts slash, clash, explosion and wall particles, dust and camera noise. |
 
-> 💡 **Overlap:** BeatSaberPlus also has a Menu Music module. Use only one of them.
+> **Overlap:** CustomMenuMusic, SoundReplacer's menu music option and the BeatSaberPlus Menu Music module all replace the menu music. Use only one of them.
+>
+> **Overlap:** Tweaks55 and the BeatSaberPlus Game Tweaker module can also turn off cut, wall, clash and world particles and camera noise. If you use ParticleOverdrive, set particles in one place only.
 
-### 🏆 Leaderboards
+### Leaderboards
 
 Integrations with external leaderboard services.
 
@@ -176,8 +216,9 @@ Integrations with external leaderboard services.
 | [BeatLeader](https://github.com/BeatSaber-Latest-Modpack/beatleader-mod) | BeatLeader leaderboard with replays and ranked maps. |
 | [AccSaber](https://github.com/BeatSaber-Latest-Modpack/accsaber-reloaded-plugin) | Leaderboards for AccSaber Reloaded, focused on accuracy maps. |
 | [Hitbloq](https://github.com/BeatSaber-Latest-Modpack/Hitbloq) | Leaderboards for community-made map pools. |
+| [PlayFirstSubmitLater](https://github.com/BeatSaber-Latest-Modpack/PlayFirstSubmitLater) | Choose after a play whether to submit your score, and block failed No Fail scores. |
 
-### 🛠️ Utilities & Performance
+### Utilities & Performance
 
 Quality-of-life, tweaks and performance improvements.
 
@@ -190,17 +231,20 @@ Quality-of-life, tweaks and performance improvements.
 | [Scribble](https://github.com/BeatSaber-Latest-Modpack/Scribble) | Lets you draw in 3D in the game scene. |
 | [TakeMeToResults](https://github.com/BeatSaber-Latest-Modpack/TakeMeToResults) | Adds a button that skips straight to the results screen. |
 | [ModsTabSorter](https://github.com/BeatSaber-Latest-Modpack/ModsTabSorter) | Lets you reorder the entries in the MODS tab of the song selection menu. |
+| [SimpleClock](https://github.com/BeatSaber-Latest-Modpack/SimpleClock) | Simple HUD clock using your system time and format. |
 | MaybeStutterFix | Stops the audio sync from hard-snapping song time on small drifts, which can cause stutters. |
 | MemoryMinimizer | Downscales custom song covers to save memory, and can let garbage collection run while paused. |
 
-## 🔄 Updates & Compatibility
+> **Overlap:** Enhancements already has a configurable in-game clock. Use SimpleClock or the Enhancements clock, not both.
+
+## Updates & Compatibility
 
 - Plugins are maintained with the goal of supporting the latest Beat Saber release.
 - Dependencies are included whenever required.
 - Outdated or incompatible plugins may be updated, replaced, or temporarily removed.
 - Plugin availability depends on compatibility with the current game version.
 
-## 📥 Installation
+## Installation
 
 1. Download the latest modpack ZIP from the download link above.
 2. Extract the archive.
@@ -209,11 +253,31 @@ Quality-of-life, tweaks and performance improvements.
 
 Always keep a backup of your existing `Plugins`, `Libs`, and `UserData` folders before installing or updating.
 
-## 💬 Feedback & Requests
+## How Plugins Are Updated & Tested
+
+Most of the updates in this modpack are made with the help of Claude (Anthropic's AI assistant).
+
+Each plugin is tested in three stages:
+
+1. On a debug build of the game.
+2. On a fresh install of the debug build.
+3. On a normal, fresh install of the game.
+
+Each stage covers a basic playthrough:
+
+- Starting a song, failing it, and reaching the end of it
+- Submitting a score and watching a replay
+- Using the internal restart (soft restart of the game)
+- Playing and finishing a multiplayer match
+- Exiting the game
+
+These are basic tests, not full coverage of every feature. If something doesn't work, please report it (see below).
+
+## Feedback & Requests
 
 Have a feature idea, found a bug, or want a plugin added? Contact **Loloppe** on Discord.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This organization is an unofficial, community-maintained collection of Beat Saber mods and libraries.
 

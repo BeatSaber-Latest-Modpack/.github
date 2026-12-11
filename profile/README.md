@@ -8,11 +8,18 @@ The goal of this organization is to make it easier to get a fully functional mod
 
 **Game version: Beat Saber 1.47.0.** This modpack is built for Beat Saber 1.47.0 only.
 
-**Get the complete modpack here:**
+### Installer (coming soon)
 
-[Download Latest Modpack (.zip)](404)
+A standalone installer is in development at [BeatSaber-Latest-Modpack/Installer](https://github.com/BeatSaber-Latest-Modpack/Installer). It is not released yet. Once available, it will:
 
-The ZIP archive includes all currently supported plugins and their required dependencies, ready to be installed.
+- Find your Beat Saber folder automatically
+- Let you pick which plugins to install, and bring in their dependencies
+- Warn you when two selected plugins overlap or conflict
+- Prefer the official BeatMods version of a plugin whenever one exists for your game version
+
+It runs on Windows. Linux (Proton) support works but has not been tested in-game yet.
+
+Always keep a backup of your existing `Plugins`, `Libs`, and `UserData` folders before installing or updating.
 
 ## Included Plugins
 
@@ -281,26 +288,32 @@ Quality-of-life, tweaks and performance improvements.
 - Outdated or incompatible plugins may be updated, replaced, or temporarily removed.
 - Plugin availability depends on compatibility with the current game version.
 
-## Installation
-
-1. Download the latest modpack ZIP from the download link above.
-2. Extract the archive.
-3. Install the included files into your Beat Saber installation, following the included folder structure.
-4. Launch Beat Saber and verify that the plugins load correctly.
-
-Always keep a backup of your existing `Plugins`, `Libs`, and `UserData` folders before installing or updating.
-
 ## How Plugins Are Updated & Tested
 
 Most of the updates in this modpack are made with the help of Claude (Anthropic's AI assistant).
 
-Each plugin is tested in three stages:
+### Versioning
 
-1. On a debug build of the game.
-2. On a fresh install of the debug build.
-3. On a normal, fresh install of the game.
+Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.47.0. The plugin's manifest id is left unchanged, so as soon as the original author publishes an update on BeatMods, that official release takes priority over the modpack version.
 
-Each stage covers a basic playthrough:
+### Testing
+
+Testing happens in stages, and each stage only runs on what passed the one before it.
+
+**Stage 1: Load test (automated)**
+
+- Every plugin is rebuilt from a clean state
+- Every manifest is checked for errors, missing dependencies, and version problems
+- Every Harmony patch and reflection target is checked against the 1.47.0 game code
+- Every plugin is booted on its own on a clean copy of the game, then the full pack is booted together, and the logs are checked for errors
+
+**Stage 2: Smoke test**
+
+Each plugin's main feature is tested once, in dependency order. Most of these checks are automated where possible (settings pages, auto-played test maps, screenshots). Score submission, VR, and visual or audio feel are still checked by hand.
+
+**Stage 3: VR playthrough**
+
+The full pack is played in VR on a debug build of the game, a fresh install of the debug build, and a normal fresh install, covering a basic playthrough:
 
 - Starting a song, failing it, and reaching the end of it
 - Submitting a score and watching a replay
@@ -309,6 +322,10 @@ Each stage covers a basic playthrough:
 - Exiting the game
 
 These are basic tests, not full coverage of every feature. If something doesn't work, please report it (see below).
+
+### Upstream Changes
+
+Upstream repositories are checked by hand every week. The check walks each fork's full chain of parent repositories up to the original project and flags new commits worth pulling into the modpack.
 
 ## Feedback & Requests
 

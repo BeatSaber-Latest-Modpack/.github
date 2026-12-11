@@ -32,7 +32,7 @@ Shared libraries that many other mods depend on.
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|
 | [AssetBundleLoadingTools](https://github.com/BeatSaber-Latest-Modpack/AssetBundleLoadingTools) | Safely loads asset bundles and fixes legacy shaders in custom assets. |
-| [AssetComponents](https://github.com/BeatSaber-Latest-Modpack/AssetComponents) | Components used by custom assets (notes, sabers, etc.) and their mods. |
+| [AssetComponents](https://github.com/qqrz997/AssetComponents) | Components used by custom assets (notes, sabers, etc.) and their mods. |
 | [BeatSaberMarkupLanguage (BSML)](https://github.com/BeatSaber-Latest-Modpack/BeatSaberMarkupLanguage) | XML-based UI framework used by most mods for their menus and settings. |
 | [BeatSaberPlaylistsLib](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlaylistsLib) | Reads, writes and manages playlists for other mods. |
 | [BS_Utils](https://github.com/BeatSaber-Latest-Modpack/Beat-Saber-Utils) | Basic shared utilities and game events for mods. |

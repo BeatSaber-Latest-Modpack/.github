@@ -56,14 +56,14 @@ General .NET and web API libraries bundled because mods need them.
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|
 | [BeatSaverSharp](https://github.com/lolPants/BeatSaverSharp) <sub>Unknown</sub> | C# client for the BeatSaver API. |
-| DynamicBone | Bone physics (hair, cloth, tails) used by Custom Avatars. |
-| FinalIK | Inverse kinematics used by Custom Avatars to pose the body from your controllers and trackers. |
+| [DynamicBone](https://assetstore.unity.com/packages/tools/animation/dynamic-bone-16743) | Bone physics (hair, cloth, tails) used by Custom Avatars. |
+| [FinalIK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290) | Inverse kinematics used by Custom Avatars to pose the body from your controllers and trackers. |
 | [IniParser](https://github.com/rickyah/ini-parser) <sub>MIT</sub> | Reads and writes INI configuration files. |
 | [OpenVR](https://github.com/nicoco007/BeatSaber-OpenVR-API) <sub>GPL-3.0</sub> | SteamVR API bindings used by AlternativePlay for trackers. |
 | [protobuf-net](https://github.com/protobuf-net/protobuf-net) <sub>Apache-2.0</sub> | Fast Protocol Buffers serialization (used by SongDetailsCache). |
-| ScoreSaberSharp | C# client for the ScoreSaber API. |
-| System.IO.Compression | .NET library for compressing and decompressing streams. |
-| System.IO.Compression.FileSystem | .NET library for working with ZIP files on disk. |
+| [ScoreSaberSharp](https://scoresaber.com) | C# client for the ScoreSaber API. |
+| [System.IO.Compression](https://dot.net/) | .NET library for compressing and decompressing streams. |
+| [System.IO.Compression.FileSystem](https://dot.net/) | .NET library for working with ZIP files on disk. |
 | [Unity.XR.Hands](https://github.com/nicoco007/BeatSaber-UnityPackages/tree/main/Unity.XR.Hands) <sub>GPL-3.0</sub> | Unity hand tracking package used by Custom Avatars. |
 | [websocket-sharp](https://github.com/sta/websocket-sharp) <sub>MIT</sub> | C# WebSocket client and server library (used by PPPredictor and BSDataPuller). |
 | [Yoga](https://github.com/reactive-platform/yoga-binding) <sub>No license</sub> | Layout engine used by the Reactive UI libraries. |

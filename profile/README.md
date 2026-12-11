@@ -119,7 +119,6 @@ Mods for adjusting your setup, controllers and play space.
 | [HapticsTweaker](https://github.com/BeatSaber-Latest-Modpack/HapticsTweaker) | Fine control over controller vibration for cuts, walls, saber clashes and more. |
 | [Height](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_Height) | Set an exact player height and finer room offset and rotation steps. |
 | [IForgor](https://github.com/BeatSaber-Latest-Modpack/IForgor) | Shows the last notes and your saber angles in the pause menu, so you know how to resume. |
-| [PauseKey](https://github.com/BeatSaber-Latest-Modpack/PauseKey) | Lets you set a custom key to pause the game. |
 | [SmallMenu](https://github.com/BeatSaber-Latest-Modpack/BeatSaberSmallMenu) | Makes the main menu smaller again. |
 | [SmoothedController](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SmoothedController) | Smooths controller movement in menus so the UI is easier to use. |
 | [StepBackWall](https://github.com/BeatSaber-Latest-Modpack/StepBackWall) | Brings back the "Step Back" wall that warns you when you leave the play area. |

@@ -15,7 +15,7 @@ A standalone installer is in development at [BeatSaber-Latest-Modpack/Installer]
 - Find your Beat Saber folder automatically
 - Let you pick which plugins to install, and bring in their dependencies
 - Warn you when two selected plugins overlap or conflict
-- Prefer the official BeatMods version of a plugin whenever one exists for your game version
+- Install the modpack version of each plugin by default, with the option to pick the official BeatMods version instead (with a warning, since BeatMods plugins might not be compatible with the modpack plugins)
 
 It runs on Windows. Linux (Proton) support works but has not been tested in-game yet.
 
@@ -287,6 +287,7 @@ Quality-of-life, tweaks and performance improvements.
 - Dependencies are included whenever required.
 - Outdated or incompatible plugins may be updated, replaced, or temporarily removed.
 - Plugin availability depends on compatibility with the current game version.
+- The installer gives priority to the modpack versions of plugins. Official BeatMods versions can still be chosen, but they might not be compatible with the modpack plugins.
 
 ## How Plugins Are Updated & Tested
 
@@ -294,7 +295,7 @@ Most of the updates in this modpack are made with the help of Claude (Anthropic'
 
 ### Versioning
 
-Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.47.0. The plugin's manifest id is left unchanged, so as soon as the original author publishes an update on BeatMods, that official release takes priority over the modpack version.
+Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.47.0. The plugin's manifest id is left unchanged. When the original author publishes an update on BeatMods, the installer still gives priority to the modpack version, since the forks include fixes that other modpack plugins may rely on. You can choose the BeatMods version instead, but it might not be compatible with the rest of the modpack.
 
 ### Testing
 

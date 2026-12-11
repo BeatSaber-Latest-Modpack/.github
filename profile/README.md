@@ -31,13 +31,13 @@ Shared libraries that many other mods depend on.
 
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|
-| [AssetBundleLoadingTools](https://github.com/BeatSaber-Latest-Modpack/AssetBundleLoadingTools) | Safely loads asset bundles and fixes legacy shaders in custom assets. |
+| [AssetBundleLoadingTools](https://github.com/nicoco007/AssetBundleLoadingTools) | Safely loads asset bundles and fixes legacy shaders in custom assets. |
 | [AssetComponents](https://github.com/qqrz997/AssetComponents) | Components used by custom assets (notes, sabers, etc.) and their mods. |
 | [BeatSaberMarkupLanguage (BSML)](https://github.com/BeatSaber-Latest-Modpack/BeatSaberMarkupLanguage) | XML-based UI framework used by most mods for their menus and settings. |
 | [BeatSaberPlaylistsLib](https://github.com/BeatSaber-Latest-Modpack/BeatSaberPlaylistsLib) | Reads, writes and manages playlists for other mods. |
 | [BS_Utils](https://github.com/BeatSaber-Latest-Modpack/Beat-Saber-Utils) | Basic shared utilities and game events for mods. |
 | [BSIPA](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-IPA-Reloaded) | The mod loader that injects all other plugins into the game. |
-| [CameraUtils](https://github.com/BeatSaber-Latest-Modpack/CameraUtils) | Standardizes object layers and rendering control for camera and visual mods. |
+| [CameraUtils](https://github.com/Reezonate/CameraUtils) | Standardizes object layers and rendering control for camera and visual mods. |
 | [CatCore](https://github.com/BeatSaber-Latest-Modpack/CatCore) | Shared Twitch chat connection used by stream mods like EnhancedStreamChat and Cherry. |
 | [ChatPlexSDK](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK_BS) ([Core](https://github.com/BeatSaber-Latest-Modpack/ChatPlexSDK)) | Shared SDK required by the BeatSaberPlus modules. |
 | [LeaderboardCore](https://github.com/BeatSaber-Latest-Modpack/LeaderboardCore) | Lets custom leaderboards attach to the in-game leaderboard panel. |
@@ -74,12 +74,12 @@ Frameworks that let mappers go beyond the base game. They only activate on maps 
 
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|
-| [Chroma](https://github.com/BeatSaber-Latest-Modpack/Heck) | Colors notes, walls, bombs and lights, and lets maps restyle environments. |
-| [CustomJSONData](https://github.com/BeatSaber-Latest-Modpack/CustomJSONData) | Allows arbitrary custom data in map files, required by the Heck suite. |
-| [Heck](https://github.com/BeatSaber-Latest-Modpack/Heck) | Core of the Heck suite: track animation and map-recommended settings. |
-| [LookupID](https://github.com/BeatSaber-Latest-Modpack/Heck) | Small native helper used by the Heck suite for fast ID lookups. |
+| [Chroma](https://github.com/Aeroluna/Heck) | Colors notes, walls, bombs and lights, and lets maps restyle environments. |
+| [CustomJSONData](https://github.com/Aeroluna/CustomJSONData) | Allows arbitrary custom data in map files, required by the Heck suite. |
+| [Heck](https://github.com/Aeroluna/Heck) | Core of the Heck suite: track animation and map-recommended settings. |
+| [LookupID](https://github.com/Aeroluna/Heck) | Small native helper used by the Heck suite for fast ID lookups. |
 | [MappingExtensions](https://github.com/Kylemc1413/MappingExtensions) | Older mapping framework for off-grid notes, precise walls and more. |
-| [NoodleExtensions](https://github.com/BeatSaber-Latest-Modpack/Heck) | Precise control over note and wall position, movement and animation. |
+| [NoodleExtensions](https://github.com/Aeroluna/Heck) | Precise control over note and wall position, movement and animation. |
 
 ### Gameplay
 
@@ -90,13 +90,13 @@ Mods that change or improve how the game plays.
 | [AlternativePlay](https://github.com/BeatSaber-Latest-Modpack/AlternativePlay) | New play styles (Darth Maul, Beat Spear, Nunchaku, Flail) and modifiers such as One Color, No Arrows and No Sliders. |
 | [Claws](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-Claws) | Hard modifier that shrinks your sabers to 0.3 m and changes the grip. |
 | [ClearMind](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ClearMind) | Hides non-gameplay V3 walls or makes walls transparent. |
-| [FailButton](https://github.com/BeatSaber-Latest-Modpack/FailButton) | Adds a button to the pause menu that fails the level. |
+| [FailButton](https://github.com/qe201020335/FailButton) | Adds a button to the pause menu that fails the level. |
 | [FocusMod](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_FocusMod) | Hides your score (or the whole HUD) except during breaks, so you can focus on the notes. |
 | [HighlightBombs](https://github.com/BeatSaber-Latest-Modpack/HighlightBombs) | Adds an outline to bombs so they stand out in dark environments (uses QuickOutline). |
 | [IntroSkip](https://github.com/BeatSaber-Latest-Modpack/Intro-Skip) | Skips long empty intros and outros in songs. |
 | [JDFixer](https://github.com/BeatSaber-Latest-Modpack/JDFixer) | Forces your preferred jump distance or reaction time across all maps. |
 | [MorePreciseNoteJumpDuration](https://github.com/BeatSaber-Latest-Modpack/MorePreciseNoteJumpDuration) | Lets you set the fixed note jump duration (reaction time) more precisely. |
-| [NoteCutGuide](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_NoteCutGuide) | Adds a guide line to arrow notes showing the cut direction. |
+| [NoteCutGuide](https://github.com/Loloppe/BeatSaber_NoteCutGuide) | Adds a guide line to arrow notes showing the cut direction. |
 | [NoteMode](https://github.com/BeatSaber-Latest-Modpack/NoteMode) | Note modifiers: remove one color, one color, no arrows, all chains or arcs, and the old bomb behavior. |
 | [PracticePlugin](https://github.com/BeatSaber-Latest-Modpack/PracticePlugin) | Practice Mode speed control (10% to 500%), seek bar and section looping. |
 | [SquatToBegin](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SquatToBegin) | Makes you do a set number of squats before a level starts or resumes. |
@@ -117,10 +117,10 @@ Mods for adjusting your setup, controllers and play space.
 | [EasyOffset](https://github.com/BeatSaber-Latest-Modpack/EasyOffset) | Easy and precise controller offset (saber position and rotation) adjustment. |
 | [FasterScroll](https://github.com/BeatSaber-Latest-Modpack/FasterScroll) | Faster song list scrolling with a custom acceleration curve and rumble. |
 | [HapticsTweaker](https://github.com/BeatSaber-Latest-Modpack/HapticsTweaker) | Fine control over controller vibration for cuts, walls, saber clashes and more. |
-| [Height](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_Height) | Set an exact player height and finer room offset and rotation steps. |
+| [Height](https://github.com/Loloppe/BeatSaber_Height) | Set an exact player height and finer room offset and rotation steps. |
 | [IForgor](https://github.com/BeatSaber-Latest-Modpack/IForgor) | Shows the last notes and your saber angles in the pause menu, so you know how to resume. |
 | [SmallMenu](https://github.com/BeatSaber-Latest-Modpack/BeatSaberSmallMenu) | Makes the main menu smaller again. |
-| [SmoothedController](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SmoothedController) | Smooths controller movement in menus so the UI is easier to use. |
+| [SmoothedController](https://github.com/kinsi55/BeatSaber_SmoothedController) | Smooths controller movement in menus so the UI is easier to use. |
 | [StepBackWall](https://github.com/BeatSaber-Latest-Modpack/StepBackWall) | Brings back the "Step Back" wall that warns you when you leave the play area. |
 | [WaitHoldUp](https://github.com/BeatSaber-Latest-Modpack/WaitHoldUp) | Opens the pause menu as soon as a map loads, so you start when you are ready. |
 
@@ -184,7 +184,7 @@ Tools for streamers and video creators.
 | [Camera2](https://github.com/BeatSaber-Latest-Modpack/CS_BeatSaber_Camera2) | Advanced desktop cameras with multiple angles, layouts and much more. |
 | [Cherry](https://github.com/BeatSaber-Latest-Modpack/Cherry) | Lightweight Twitch chat song request system. |
 | [EnhancedStreamChat](https://github.com/BeatSaber-Latest-Modpack/EnhancedStreamChat-v3) | Shows your Twitch chat in-game, in menus and during play, with emotes and emoji. |
-| [HSVLayer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_HSVLayer) | Changes the display layer of cut scores so they stay visible with UI hidden. |
+| [HSVLayer](https://github.com/Loloppe/BeatSaber_HSVLayer) | Changes the display layer of cut scores so they stay visible with UI hidden. |
 | [HttpPlayButtonStatus](https://github.com/BeatSaber-Latest-Modpack/HttpPlayButtonStatus) | Sends a play-button event through HttpSiraStatus, for OBS scene-control scripts. |
 | [HttpSiraStatus](https://github.com/BeatSaber-Latest-Modpack/HttpSiraStatus) | Publishes live game state over HTTP and WebSocket for stream overlays and external tools. |
 | [HttpStatusExtention](https://github.com/BeatSaber-Latest-Modpack/HttpStatusExtention) | Adds ranked map info and live ScoreSaber, BeatLeader and AccSaber pp/AP to HttpSiraStatus. |
@@ -205,31 +205,31 @@ Change how the game looks.
 | [BetterLegacyLights](https://github.com/BeatSaber-Latest-Modpack/BetterLegacyLights) | Brings back the original static lights look on V1 and V2 environments. |
 | [CustomAvatars](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomAvatars) | Custom player models for body presence, with full-body tracking support and a mirror. |
 | [CustomBackgrounds](https://github.com/BeatSaber-Latest-Modpack/CustomBackgrounds) | Custom skybox images in the menu and in game, with rotation and scale. |
-| [CustomBanners](https://github.com/BeatSaber-Latest-Modpack/CustomBanners) | Replaces the main menu banners with your own images. |
+| [CustomBanners](https://github.com/Loloppe/CustomBanners) | Replaces the main menu banners with your own images. |
 | [CustomMenuMusic](https://github.com/BeatSaber-Latest-Modpack/CustomMenuMusic) | Plays your own .ogg songs as menu music, with a "Now Playing" display. |
 | [CustomNotes](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomNotes) | Replaces the default notes with custom models. |
 | [CustomPillows](https://github.com/BeatSaber-Latest-Modpack/CustomPillows) | Decorates the menu with pillows printed with your own images. |
 | [CustomPlatforms](https://github.com/BeatSaber-Latest-Modpack/CustomPlatforms) | Replaces the platform and environment with custom ones, also in the menu. |
-| [CustomSaberColors](https://github.com/BeatSaber-Latest-Modpack/CustomSaberColors) | Sets your saber colors separately from the note colors. |
+| [CustomSaberColors](https://github.com/qqrz997/CustomSaberColors) | Sets your saber colors separately from the note colors. |
 | [CustomSabersLite](https://github.com/BeatSaber-Latest-Modpack/CustomSabersLite) | Replaces the default sabers with custom sabers. |
 | [CustomWalls](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomWalls) | Replaces the wall materials and meshes, and can hide the wall frame. |
 | [DebrisTweaks](https://github.com/BeatSaber-Latest-Modpack/DebrisTweaks) | Customizes note debris: size, lifetime, speed, gravity, or turns it off. |
 | [Greetings](https://github.com/BeatSaber-Latest-Modpack/Greetings) | Plays a video when the game starts or exits, or on demand. |
 | [HideTheGradient](https://github.com/BeatSaber-Latest-Modpack/HideTheGradient) | Removes the gradient background added to older environments. |
-| [HideTheLogo](https://github.com/BeatSaber-Latest-Modpack/HideTheLogo) | Hides the Beat Saber logo in the main menu. |
+| [HideTheLogo](https://github.com/TheBlackParrot/HideTheLogo) | Hides the Beat Saber logo in the main menu. |
 | [HideThePanels](https://github.com/BeatSaber-Latest-Modpack/HideThePanels) | Hides panels and buttons you don't use in the main menu. |
 | [HitScoreVisualizer](https://github.com/BeatSaber-Latest-Modpack/HitScoreVisualizer) | Colors and customizes the score popups when you hit notes. |
 | [ImageCoverExpander](https://github.com/BeatSaber-Latest-Modpack/ImageCoverExpander) | Expands the song cover to fill the level details panel. |
 | [ImageFactory](https://github.com/BeatSaber-Latest-Modpack/ImageFactory) | Place and customize your own images around the game. |
-| [KeepMyOverridesPls](https://github.com/BeatSaber-Latest-Modpack/KeepMyOverridesPls) | Stops the game from disabling your environment and color scheme overrides. |
+| [KeepMyOverridesPls](https://github.com/qqrz997/KeepMyOverridesPls) | Stops the game from disabling your environment and color scheme overrides. |
 | [MenuCoverColors](https://github.com/BeatSaber-Latest-Modpack/BS_MenuCoverColors) | Colors the menu environment from the selected map's cover art. |
 | [MenuFloaters](https://github.com/BeatSaber-Latest-Modpack/MenuFloaters) | Changes the number, color and placement of the floating notes in the menu. |
-| [MenuSaberColors](https://github.com/BeatSaber-Latest-Modpack/MenuSaberColors) | Colors your menu pointers with your selected color scheme. |
+| [MenuSaberColors](https://github.com/qqrz997/MenuSaberColors) | Colors your menu pointers with your selected color scheme. |
 | [MenuSelector](https://github.com/BeatSaber-Latest-Modpack/MenuSelector) | Switch between the built-in main menu environments. |
 | [NullponSpectrum](https://github.com/BeatSaber-Latest-Modpack/NullponSpectrum) | Adds audio visualizers around the play area that move with the music. |
 | [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | Shows cute anime images from various web APIs in-game. |
 | [ParticleOverdrive](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-ParticleOverdrive) | Adjusts slash, clash, explosion and wall particles, dust and camera noise. |
-| [PitchBlack](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_PitchBlack) | Turns off environment lighting events and effects for a dark, static environment. |
+| [PitchBlack](https://github.com/Loloppe/BeatSaber_PitchBlack) | Turns off environment lighting events and effects for a dark, static environment. |
 | [SaberRandomizer](https://github.com/BeatSaber-Latest-Modpack/SaberRandomizer) | Picks one of your custom sabers at random every time you play. |
 | [SoundReplacer](https://github.com/BeatSaber-Latest-Modpack/SoundReplacer) | Replaces hit, miss, click, level cleared/failed sounds and menu music. |
 | [Technicolor](https://github.com/BeatSaber-Latest-Modpack/Technicolor) | Rainbow colors for lights, notes, walls, sabers and bombs (uses Chroma). |

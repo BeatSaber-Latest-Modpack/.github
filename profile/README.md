@@ -56,6 +56,10 @@ General .NET and web API libraries bundled because mods need them.
 | ScoreSaberSharp | C# client for the ScoreSaber API. |
 | [websocket-sharp](https://github.com/sta/websocket-sharp) | C# WebSocket client and server library (used by PPPredictor and BSDataPuller). |
 | [Yoga](https://github.com/reactive-platform/yoga-binding) | Layout engine used by the Reactive UI libraries. |
+| DynamicBone | Bone physics (hair, cloth, tails) used by Custom Avatars. |
+| FinalIK | Inverse kinematics used by Custom Avatars to pose the body from your controllers and trackers. |
+| OpenVR | SteamVR API bindings used by AlternativePlay for trackers. |
+| Unity.XR.Hands | Unity hand tracking package used by Custom Avatars. |
 
 ### Custom Map Support
 
@@ -87,8 +91,13 @@ Mods that change or improve how the game plays.
 | [Claws](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-Claws) | Hard modifier that shrinks your sabers to 0.3 m and changes the grip. |
 | [SquatToBegin](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SquatToBegin) | Makes you do a set number of squats before a level starts or resumes. |
 | [FailButton](https://github.com/BeatSaber-Latest-Modpack/FailButton) | Adds a button to the pause menu that fails the level. |
+| [AlternativePlay](https://github.com/BeatSaber-Latest-Modpack/AlternativePlay) | New play styles (Darth Maul, Beat Spear, Nunchaku, Flail) and modifiers such as One Color, No Arrows and No Sliders. |
+| [NoteMode](https://github.com/BeatSaber-Latest-Modpack/NoteMode) | Note modifiers: remove one color, one color, no arrows, all chains or arcs, and the old bomb behavior. |
+| [TrickSaber](https://github.com/BeatSaber-Latest-Modpack/TrickSaber) | Spin and throw your sabers with configurable controller buttons. |
 
 > **Overlap:** Tweaks55 also has a "Make Walls Transparent" option. If that is all you need from ClearMind, use only one of them.
+>
+> **Overlap:** AlternativePlay and NoteMode both have One Color and No Arrows modifiers. Turn each one on in only one of them. NoteMode's Remove Red and Remove Blue were made to go with AlternativePlay's play styles.
 
 ### Comfort & Controls
 
@@ -154,6 +163,7 @@ Track your performance during and after a play.
 | [ComboSplitter](https://github.com/BeatSaber-Latest-Modpack/ComboSplitter) | Splits the combo counter to show the combo of each hand. |
 | [PerformanceMeter](https://github.com/BeatSaber-Latest-Modpack/PerformanceMeter) | Graph of your energy, accuracy or cut scores over the map on the results screen. |
 | [SongChartVisualizer](https://github.com/BeatSaber-Latest-Modpack/SongChartVisualizer) | In-game chart of the map's note density and difficulty. |
+| [BeatSaviorUI](https://github.com/BeatSaber-Latest-Modpack/BeatSaviorUI) | Adds detailed stats (accuracy per hand, timing, overswing and more) to the results screen. Nothing is uploaded. |
 
 > **Pick one:** SongChartVisualizer and the BeatSaberPlus Song Chart Visualizer module both show the in-game chart. They are marked as conflicting, so only one will load.
 
@@ -201,10 +211,36 @@ Change how the game looks.
 | [SoundReplacer](https://github.com/BeatSaber-Latest-Modpack/SoundReplacer) | Replaces hit, miss, click, level cleared/failed sounds and menu music. |
 | [MenuSelector](https://github.com/BeatSaber-Latest-Modpack/MenuSelector) | Switch between the built-in main menu environments. |
 | [ParticleOverdrive](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-ParticleOverdrive) | Adjusts slash, clash, explosion and wall particles, dust and camera noise. |
+| [CustomAvatars](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomAvatars) | Custom player models for body presence, with full-body tracking support and a mirror. |
+| [CustomPlatforms](https://github.com/BeatSaber-Latest-Modpack/CustomPlatforms) | Replaces the platform and environment with custom ones, also in the menu. |
+| [CustomWalls](https://github.com/BeatSaber-Latest-Modpack/BeatSaberCustomWalls) | Replaces the wall materials and meshes, and can hide the wall frame. |
+| [CustomBackgrounds](https://github.com/BeatSaber-Latest-Modpack/CustomBackgrounds) | Custom skybox images in the menu and in game, with rotation and scale. |
+| [CustomPillows](https://github.com/BeatSaber-Latest-Modpack/CustomPillows) | Decorates the menu with pillows printed with your own images. |
+| [CustomSaberColors](https://github.com/BeatSaber-Latest-Modpack/CustomSaberColors) | Sets your saber colors separately from the note colors. |
+| [SaberRandomizer](https://github.com/BeatSaber-Latest-Modpack/SaberRandomizer) | Picks one of your custom sabers at random every time you play. |
+| [MenuSaberColors](https://github.com/BeatSaber-Latest-Modpack/MenuSaberColors) | Colors your menu pointers with your selected color scheme. |
+| [MenuCoverColors](https://github.com/BeatSaber-Latest-Modpack/BS_MenuCoverColors) | Colors the menu environment from the selected map's cover art. |
+| [MenuFloaters](https://github.com/BeatSaber-Latest-Modpack/MenuFloaters) | Changes the number, color and placement of the floating notes in the menu. |
+| [HideTheLogo](https://github.com/BeatSaber-Latest-Modpack/HideTheLogo) | Hides the Beat Saber logo in the main menu. |
+| [HideThePanels](https://github.com/BeatSaber-Latest-Modpack/HideThePanels) | Hides panels and buttons you don't use in the main menu. |
+| [Technicolor](https://github.com/BeatSaber-Latest-Modpack/Technicolor) | Rainbow colors for lights, notes, walls, sabers and bombs (uses Chroma). |
+| [BetterLegacyLights](https://github.com/BeatSaber-Latest-Modpack/BetterLegacyLights) | Brings back the original static lights look on V1 and V2 environments. |
+| [DebrisTweaks](https://github.com/BeatSaber-Latest-Modpack/DebrisTweaks) | Customizes note debris: size, lifetime, speed, gravity, or turns it off. |
+| [NullponSpectrum](https://github.com/BeatSaber-Latest-Modpack/NullponSpectrum) | Adds audio visualizers around the play area that move with the music. |
 
 > **Overlap:** CustomMenuMusic, SoundReplacer's menu music option and the BeatSaberPlus Menu Music module all replace the menu music. Use only one of them.
 >
 > **Overlap:** Tweaks55 and the BeatSaberPlus Game Tweaker module can also turn off cut, wall, clash and world particles and camera noise. If you use ParticleOverdrive, set particles in one place only.
+>
+> **Overlap:** DebrisTweaks, Tweaks55 ("Disable Debris") and the BeatSaberPlus Game Tweaker module can all turn off note debris. Set it in one place only.
+>
+> **Overlap:** BetterLegacyLights, Tweaks55's static lights toggle and PitchBlack all change environment lights. Use only one of them for static lights.
+>
+> **Overlap:** Technicolor's rainbow saber style replaces the colors set by CustomSaberColors. Leave Technicolor's sabers off if you use CustomSaberColors.
+>
+> **Overlap:** MenuCoverColors and Tweaks55's "Menu lighting color" both set the menu environment colors. Use one of them.
+>
+> **Overlap:** MenuFloaters ("Disable Default Piles") and CustomBackgrounds (hide menu notes and the pile of notes) both hide the menu's notes. Set it in one of them.
 
 ### Leaderboards
 
@@ -232,6 +268,7 @@ Quality-of-life, tweaks and performance improvements.
 | [TakeMeToResults](https://github.com/BeatSaber-Latest-Modpack/TakeMeToResults) | Adds a button that skips straight to the results screen. |
 | [ModsTabSorter](https://github.com/BeatSaber-Latest-Modpack/ModsTabSorter) | Lets you reorder the entries in the MODS tab of the song selection menu. |
 | [SimpleClock](https://github.com/BeatSaber-Latest-Modpack/SimpleClock) | Simple HUD clock using your system time and format. |
+| [ModelMenu](https://github.com/BeatSaber-Latest-Modpack/ModelMenu) | Browse and download sabers, avatars, platforms, notes, walls and more from ModelSaber in-game. |
 | MaybeStutterFix | Stops the audio sync from hard-snapping song time on small drifts, which can cause stutters. |
 | MemoryMinimizer | Downscales custom song covers to save memory, and can let garbage collection run while paused. |
 

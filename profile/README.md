@@ -160,7 +160,7 @@ Track your performance during and after a play.
 | [ComboSplitter](https://github.com/BeatSaber-Latest-Modpack/ComboSplitter) | MIT | Splits the combo counter to show the combo of each hand. |
 | [Counters+](https://github.com/BeatSaber-Latest-Modpack/CountersPlus) | MIT | Configurable collection of in-game counters (accuracy, misses, notes, progress, etc). |
 | [ExpCounter](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_ExpCounter) | MIT | Counters+ counter showing how much BeatLeader XP your current play is worth. |
-| [FCPercentage](https://github.com/BeatSaber-Latest-Modpack/FC-Percentage) | No license | Shows your accuracy as if you had a full combo. |
+| [FCPercentage](https://github.com/BeatSaber-Latest-Modpack/FC-Percentage) | MIT | Shows your accuracy as if you had a full combo. |
 | [FPS-Counter](https://github.com/BeatSaber-Latest-Modpack/FPS-Counter) | MIT | Shows your in-game FPS, with optional Counters+ integration. |
 | [PBOT](https://github.com/BeatSaber-Latest-Modpack/PBOT) | MIT | Shows your personal best accuracy at the same point in the song, so you can compare live. |
 | [PerformanceMeter](https://github.com/BeatSaber-Latest-Modpack/PerformanceMeter) | MIT | Graph of your energy, accuracy or cut scores over the map on the results screen. |

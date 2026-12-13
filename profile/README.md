@@ -165,7 +165,7 @@ Track your performance during and after a play.
 | [PBOT](https://github.com/BeatSaber-Latest-Modpack/PBOT) | MIT | Shows your personal best accuracy at the same point in the song, so you can compare live. |
 | [PerformanceMeter](https://github.com/BeatSaber-Latest-Modpack/PerformanceMeter) | MIT | Graph of your energy, accuracy or cut scores over the map on the results screen. |
 | [PPCounter](https://github.com/BeatSaber-Latest-Modpack/PPCounter) | MIT | Counters+ counter showing how much pp your current play is worth on ranked maps. |
-| [PPPredictor](https://github.com/BeatSaber-Latest-Modpack/PPPredictor) ([Core](https://github.com/BeatSaber-Latest-Modpack/PPPredictor.Core)) | No license | Shows how much pp and rank a play could earn on ScoreSaber, BeatLeader and other leaderboards. |
+| [PPPredictor](https://github.com/BeatSaber-Latest-Modpack/PPPredictor) ([Core](https://github.com/BeatSaber-Latest-Modpack/PPPredictor.Core)) | MIT | Shows how much pp and rank a play could earn on ScoreSaber, BeatLeader and other leaderboards. |
 | [SkillProgression](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_SkillProgression) | MIT | Shows where you stand by play style and suggests what to play next to improve. |
 | [SliceDetails](https://github.com/BeatSaber-Latest-Modpack/SliceDetails) | MIT | Shows your average cut per angle and grid position in the pause menu and results screen. |
 | [SliceVisualizer](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-SliceVisualizer) | MIT | Shows how far off-center each cut is, to help you train accuracy. |

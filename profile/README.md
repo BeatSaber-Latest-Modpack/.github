@@ -307,18 +307,24 @@ Testing happens in stages, and each stage only runs on what passed the one befor
 - Every Harmony patch and reflection target is checked against the 1.47.0 game code
 - Every plugin is booted on its own on a clean copy of the game, then the full pack is booted together, and the logs are checked for errors
 
-**Stage 2: Smoke test**
+**Stage 2: Smoke test (automated)**
 
-Each plugin's main feature is tested once, in dependency order. Most of these checks are automated where possible (settings pages, auto-played test maps, screenshots). Score submission, VR, and visual or audio feel are still checked by hand.
+Each plugin's main feature is tested once, in dependency order. These checks are automated (settings pages, auto-played test maps, screenshots), including a fully automated test that checks that most plugins' settings work as intended.
 
-**Stage 3: VR playthrough**
+**Stage 3: Installer test**
 
-The full pack is played in VR on a debug build of the game, a fresh install of the debug build, and a normal fresh install, covering a basic playthrough:
+Before each release, the installer is run on a fresh install of Beat Saber 1.47.0, and the game is checked to load the installed plugins with no errors.
 
-- Starting a song, failing it, and reaching the end of it
-- Submitting a score and watching a replay
-- Using the internal restart (soft restart of the game)
-- Playing and finishing a multiplayer match
+**Stage 4: VR test**
+
+The pack is given a short, minimal test in VR, on a debug build of Beat Saber and on a normal install:
+
+- Starting a map, quitting it, and reaching the end of it
+- Submitting a score and watching a ScoreSaber and BeatLeader replay
+- Checking that visuals and audio look and sound right
+- Playing a map in multiplayer and campaign
+- Doing an internal-restart
+- Repeat the 4 steps above
 - Exiting the game
 
 These are basic tests, not full coverage of every feature. If something doesn't work, please report it (see below).

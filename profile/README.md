@@ -43,7 +43,7 @@ Shared libraries that many other mods depend on.
 | [LeaderboardCore](https://github.com/BeatSaber-Latest-Modpack/LeaderboardCore) | GPL-3.0 | Lets custom leaderboards attach to the in-game leaderboard panel. |
 | [ModifiersCore](https://github.com/BeatSaber-Latest-Modpack/modifiers-core) | No license | Framework for creating and managing custom gameplay modifiers. |
 | [QuickOutline](https://github.com/BeatSaber-Latest-Modpack/QuickOutline) | MIT | Unity outline effect used by HighlightBombs (built into its DLL). |
-| [Reactive Suite](https://github.com/BeatSaber-Latest-Modpack/reactive-mono) | No license | Reactive UI libraries and SDKs used by newer mods such as BeatLeader. |
+| [Reactive Suite](https://github.com/BeatSaber-Latest-Modpack/reactive-mono) | MIT | Reactive UI libraries and SDKs used by newer mods such as BeatLeader. |
 | [SabersCore](https://github.com/BeatSaber-Latest-Modpack/SabersCore) | MIT | Shared utilities for custom saber mods. |
 | [SiraUtil](https://github.com/BeatSaber-Latest-Modpack/SiraUtil) | MIT | Utility and dependency-injection toolkit that gives modders more tools to extend the game. |
 | [SongCore](https://github.com/BeatSaber-Latest-Modpack/SongCore) | MIT | Loads custom songs and handles map requirements, suggestions and extra song data. |
@@ -55,8 +55,9 @@ General .NET and web API libraries bundled because mods need them.
 
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | License&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|:---|
-| [BeatSaverSharp](https://github.com/lolPants/BeatSaverSharp) | Unknown | C# client for the BeatSaver API. |
+| [BeatSaverSharp](https://github.com/Auros/BeatSaverSharper) | MIT | C# client for the BeatSaver API. |
 | [DynamicBone](https://assetstore.unity.com/packages/tools/animation/dynamic-bone-16743) | - | Bone physics (hair, cloth, tails) used by Custom Avatars. |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | GPL-3.0 | Video converter used by BeatSaberTheater to download videos. |
 | [FinalIK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290) | - | Inverse kinematics used by Custom Avatars to pose the body from your controllers and trackers. |
 | [IniParser](https://github.com/rickyah/ini-parser) | MIT | Reads and writes INI configuration files. |
 | [OpenVR](https://github.com/nicoco007/BeatSaber-OpenVR-API) | GPL-3.0 | SteamVR API bindings used by AlternativePlay for trackers. |
@@ -295,6 +296,8 @@ Most of the updates in this modpack are made with the help of Claude (Anthropic'
 ### Versioning
 
 Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.46.0. The plugin's manifest id is left unchanged. When the original author publishes an update on BeatMods, the installer keeps using the modpack version until the BeatMods version is verified to work with the rest of the modpack, since the forks include fixes that other modpack plugins may rely on. You can choose the BeatMods version instead, but it might not be compatible with the rest of the modpack.
+
+Plugins that need no changes are built from the original project instead of a fork (Heck, CustomJSONData and CameraUtils, for example). Their names link to that project in the tables above, and they keep their original version number and game version. The game may log that they were made for an older version, which is expected.
 
 ### Testing
 

@@ -6,7 +6,7 @@ The goal of this organization is to make it easier to get a fully functional mod
 
 ## Download
 
-**Game version: Beat Saber 1.47.0.** This modpack is built for Beat Saber 1.47.0 only.
+**Game version: Beat Saber 1.46.0 - 1.47.0.** This modpack is built for Beat Saber 1.46.0 - 1.47.0 only.
 
 ### Installer (coming soon)
 
@@ -294,7 +294,7 @@ Most of the updates in this modpack are made with the help of Claude (Anthropic'
 
 ### Versioning
 
-Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.47.0. The plugin's manifest id is left unchanged. When the original author publishes an update on BeatMods, the installer keeps using the modpack version until the BeatMods version is verified to work with the rest of the modpack, since the forks include fixes that other modpack plugins may rely on. You can choose the BeatMods version instead, but it might not be compatible with the rest of the modpack.
+Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.46.0. The plugin's manifest id is left unchanged. When the original author publishes an update on BeatMods, the installer keeps using the modpack version until the BeatMods version is verified to work with the rest of the modpack, since the forks include fixes that other modpack plugins may rely on. You can choose the BeatMods version instead, but it might not be compatible with the rest of the modpack.
 
 ### Testing
 

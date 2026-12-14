@@ -222,7 +222,7 @@ Change how the game looks.
 | [ImageCoverExpander](https://github.com/BeatSaber-Latest-Modpack/ImageCoverExpander) | MIT | Expands the song cover to fill the level details panel. |
 | [ImageFactory](https://github.com/BeatSaber-Latest-Modpack/ImageFactory) | MIT | Place and customize your own images around the game. |
 | [KeepMyOverridesPls](https://github.com/qqrz997/KeepMyOverridesPls) | MIT | Stops the game from disabling your environment and color scheme overrides. |
-| [MenuCoverColors](https://github.com/BeatSaber-Latest-Modpack/BS_MenuCoverColors) | MIT | Colors the menu environment from the selected map's cover art. |
+| [MenuCoverColors](https://github.com/BeatSaber-Latest-Modpack/MenuCoverColors) | MIT | Colors the menu environment from the selected map's cover art. |
 | [MenuFloaters](https://github.com/BeatSaber-Latest-Modpack/MenuFloaters) | MIT | Changes the number, color and placement of the floating notes in the menu. |
 | [MenuSaberColors](https://github.com/qqrz997/MenuSaberColors) | No license | Colors your menu pointers with your selected color scheme. |
 | [MenuSelector](https://github.com/BeatSaber-Latest-Modpack/MenuSelector) | MIT | Switch between the built-in main menu environments. |

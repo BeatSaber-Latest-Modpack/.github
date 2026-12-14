@@ -229,7 +229,7 @@ Change how the game looks.
 | [NullponSpectrum](https://github.com/BeatSaber-Latest-Modpack/NullponSpectrum) | MIT | Adds audio visualizers around the play area that move with the music. |
 | [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | MIT | Shows cute anime images from various web APIs in-game. |
 | [ParticleOverdrive](https://github.com/BeatSaber-Latest-Modpack/BeatSaber-ParticleOverdrive) | ISC | Adjusts slash, clash, explosion and wall particles, dust and camera noise. |
-| [PitchBlack](https://github.com/Loloppe/BeatSaber_PitchBlack) | MIT | Turns off environment lighting events and effects for a dark, static environment. |
+| [PitchBlack](https://github.com/BeatSaber-Latest-Modpack/BeatSaber_PitchBlack) | MIT | Turns off environment lighting events and effects for a dark, static environment. |
 | [SaberRandomizer](https://github.com/BeatSaber-Latest-Modpack/SaberRandomizer) | MIT | Picks one of your custom sabers at random every time you play. |
 | [SoundReplacer](https://github.com/BeatSaber-Latest-Modpack/SoundReplacer) | MIT | Replaces hit, miss, click, level cleared/failed sounds and menu music. |
 | [Technicolor](https://github.com/BeatSaber-Latest-Modpack/Technicolor) | MIT | Rainbow colors for lights, notes, walls, sabers and bombs (uses Chroma). |

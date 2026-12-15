@@ -2,28 +2,17 @@
 
 A collection of Beat Saber mods, plugins, and libraries maintained and updated for the **latest version of Beat Saber**.
 
-The goal of this organization is to make it easier to get a fully functional modded Beat Saber setup without having to manually search for, download, and update individual plugins and their dependencies.
+The plugins are forked, updated for the latest game version, and tested together here.
 
-## Download
+## Status
 
-**Game version: Beat Saber 1.46.0 - 1.47.0.** This modpack is built for Beat Saber 1.46.0 - 1.47.0 only.
+**Game version: Beat Saber 1.46.0 - 1.47.0.**
 
-### Installer (coming soon)
+There is no release for now. The plugins are kept up to date and tested, but no modpack, installer or plugin download is published. The forks' source code is available in this organization.
 
-A standalone installer is in development at [BeatSaber-Latest-Modpack/Installer](https://github.com/BeatSaber-Latest-Modpack/Installer). It is not released yet. Once available, it will:
+## Plugins
 
-- Find your Beat Saber folder automatically
-- Let you pick which plugins to install, and bring in their dependencies
-- Warn you when two selected plugins overlap or conflict
-- Install the official BeatMods version of plugins that are verified to work with the modpack, and the modpack version of all others. You can pick the other version of a plugin yourself (with a warning for BeatMods versions that aren't verified, since they might not be compatible with the modpack plugins)
-
-It runs on Windows. Linux (Proton) support works but has not been tested in-game yet.
-
-Always keep a backup of your existing `Plugins`, `Libs`, and `UserData` folders before installing or updating.
-
-## Included Plugins
-
-The following plugins and libraries are currently included in the modpack. Names link to the fork in this organization, or to the original project when no fork exists.
+The following plugins and libraries are currently maintained and tested here. Names link to the fork in this organization, or to the original project when no fork exists.
 
 ### Core Libraries
 
@@ -284,18 +273,17 @@ Quality-of-life, tweaks and performance improvements.
 ## Updates & Compatibility
 
 - Plugins are maintained with the goal of supporting the latest Beat Saber release.
-- Dependencies are included whenever required.
+- Their dependencies are maintained and tested with them.
 - Outdated or incompatible plugins may be updated, replaced, or temporarily removed.
 - Plugin availability depends on compatibility with the current game version.
-- The installer uses the official BeatMods version of a plugin once it is verified to work with the modpack, and the modpack version until then. Other BeatMods versions can still be chosen, but they might not be compatible with the modpack plugins.
 
 ## How Plugins Are Updated & Tested
 
-Most of the updates in this modpack are made with the help of Claude (Anthropic's AI assistant).
+Most of the updates here are made with the help of Claude (Anthropic's AI assistant).
 
 ### Versioning
 
-Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`) and targets game version 1.46.0. The plugin's manifest id is left unchanged. When the original author publishes an update on BeatMods, the installer keeps using the modpack version until the BeatMods version is verified to work with the rest of the modpack, since the forks include fixes that other modpack plugins may rely on. You can choose the BeatMods version instead, but it might not be compatible with the rest of the modpack.
+Each fork is versioned as `<upstream version>+modpack.N` (for example `1.2.0+modpack.1`), so its versions never clash with the original author's releases on BeatMods. Forks target game version 1.46.0, and the plugin's manifest id is left unchanged.
 
 Plugins that need no changes are built from the original project instead of a fork (Heck, CustomJSONData and CameraUtils, for example). Their names link to that project in the tables above, and they keep their original version number and game version. The game may log that they were made for an older version, which is expected.
 
@@ -314,13 +302,9 @@ Testing happens in stages, and each stage only runs on what passed the one befor
 
 Each plugin's main feature is tested once, in dependency order. These checks are automated (settings pages, auto-played test maps, screenshots), including a fully automated test that checks that most plugins' settings work as intended.
 
-**Stage 3: Installer test**
+**Stage 3: VR test**
 
-Before each release, the installer is run on a fresh install of Beat Saber 1.47.0, and the game is checked to load the installed plugins with no errors.
-
-**Stage 4: VR test**
-
-The pack is given a short, minimal test in VR, on a debug build of Beat Saber and on a normal install:
+The plugins are given a short, minimal test in VR, on a debug build of Beat Saber and on a normal install:
 
 - Starting a map, quitting it, and reaching the end of it
 - Submitting a score and watching a ScoreSaber and BeatLeader replay
@@ -334,7 +318,7 @@ These are basic tests, not full coverage of every feature. If something doesn't 
 
 ### Upstream Changes
 
-Upstream repositories are checked by hand every week. The check walks each fork's full chain of parent repositories up to the original project and flags new commits worth pulling into the modpack.
+Upstream repositories are checked by hand every week. The check walks each fork's full chain of parent repositories up to the original project and flags new commits worth pulling into the forks.
 
 ## Feedback & Requests
 

@@ -103,7 +103,7 @@ Mods for adjusting your setup, controllers and play space.
 | Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | License&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp; | Description<img width="5000" height="0" src="https://github.githubassets.com/images/spinners/octocat-spinner-32.gif"> |
 |:---|:---|:---|
 | [BetterPause](https://github.com/BeatSaber-Latest-Modpack/BetterPause) | MIT | Customizable pause menu: colors, mapper name, button styles and more. |
-| [DrinkWater](https://github.com/BeatSaber-Latest-Modpack/DrinkWater) | No license | Reminds you to drink water during play sessions. |
+| [DrinkWater](https://github.com/BeatSaber-Latest-Modpack/DrinkWater) | MIT | Reminds you to drink water during play sessions. |
 | [EasyOffset](https://github.com/BeatSaber-Latest-Modpack/EasyOffset) | MIT | Easy and precise controller offset (saber position and rotation) adjustment. |
 | [FasterScroll](https://github.com/BeatSaber-Latest-Modpack/FasterScroll) | MIT | Faster song list scrolling with a custom acceleration curve and rumble. |
 | [HapticsTweaker](https://github.com/BeatSaber-Latest-Modpack/HapticsTweaker) | MIT | Fine control over controller vibration for cuts, walls, saber clashes and more. |

@@ -214,7 +214,7 @@ Change how the game looks.
 | [KeepMyOverridesPls](https://github.com/qqrz997/KeepMyOverridesPls) | MIT | Stops the game from disabling your environment and color scheme overrides. |
 | [MenuCoverColors](https://github.com/nicoco007/MenuCoverColors) | MIT | Colors the menu environment from the selected map's cover art. |
 | [MenuFloaters](https://github.com/BeatSaber-Latest-Modpack/MenuFloaters) | MIT | Changes the number, color and placement of the floating notes in the menu. |
-| [MenuSaberColors](https://github.com/qqrz997/MenuSaberColors) | No license | Colors your menu pointers with your selected color scheme. |
+| [MenuSaberColors](https://github.com/qqrz997/MenuSaberColors) | MIT | Colors your menu pointers with your selected color scheme. |
 | [MenuSelector](https://github.com/BeatSaber-Latest-Modpack/MenuSelector) | MIT | Switch between the built-in main menu environments. |
 | [NullponSpectrum](https://github.com/BeatSaber-Latest-Modpack/NullponSpectrum) | MIT | Adds audio visualizers around the play area that move with the music. |
 | [Nya](https://github.com/BeatSaber-Latest-Modpack/Nya) | MIT | Shows cute anime images from various web APIs in-game. |

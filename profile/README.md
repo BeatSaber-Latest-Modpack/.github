@@ -243,7 +243,6 @@ Integrations with external leaderboard services.
 | [AccSaber](https://github.com/BeatSaber-Latest-Modpack/accsaber-reloaded-plugin) | GPL-3.0 | Leaderboards for AccSaber Reloaded, focused on accuracy maps. |
 | [BeatLeader](https://github.com/BeatSaber-Latest-Modpack/beatleader-mod) | MIT | BeatLeader leaderboard with replays and ranked maps. |
 | [Hitbloq](https://github.com/BeatSaber-Latest-Modpack/Hitbloq) | GPL-3.0 | Leaderboards for community-made map pools. |
-| [PlayFirstSubmitLater](https://github.com/BeatSaber-Latest-Modpack/PlayFirstSubmitLater) | No license | Choose after a play whether to submit your score, and block failed No Fail scores. |
 | [ScoreSaber](https://github.com/BeatSaber-Latest-Modpack/pc-mod) | MIT | Official ScoreSaber leaderboard and ranked pp system. |
 
 ### Utilities & Performance
@@ -259,6 +258,7 @@ Quality-of-life, tweaks and performance improvements.
 | MemoryMinimizer | - | Downscales custom song covers to save memory, and can let garbage collection run while paused. |
 | [ModelMenu](https://github.com/BeatSaber-Latest-Modpack/ModelMenu) | MIT | Browse and download sabers, avatars, platforms, notes, walls and more from ModelSaber in-game. |
 | [ModsTabSorter](https://github.com/BeatSaber-Latest-Modpack/ModsTabSorter) | MIT | Lets you reorder the entries in the MODS tab of the song selection menu. |
+| [PlayFirstSubmitLater](https://github.com/BeatSaber-Latest-Modpack/PlayFirstSubmitLater) | No license | Choose after a play whether to submit your score, and block failed No Fail scores. |
 | [Scribble](https://github.com/BeatSaber-Latest-Modpack/Scribble) | MIT | Lets you draw in 3D in the game scene. |
 | [SimpleClock](https://github.com/BeatSaber-Latest-Modpack/SimpleClock) | MIT | Simple HUD clock using your system time and format. |
 | [TakeMeToResults](https://github.com/BeatSaber-Latest-Modpack/TakeMeToResults) | GPL-3.0 | Adds a button that skips straight to the results screen. |
@@ -319,6 +319,9 @@ Found a bug or want a plugin added? Contact **Loloppe** on Discord.
 ## Disclaimer
 
 This organization is an unofficial, collection of Beat Saber mods and libraries.
+
 All plugins remain the property of their respective authors. Credit goes to the original developers and contributors.
+
 This project is not affiliated with, endorsed by, or associated with Beat Games or Meta.
+
 Please support the original mod developers whenever possible.
